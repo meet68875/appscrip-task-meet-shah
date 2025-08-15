@@ -24,3 +24,24 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* globals.css */
+@font-face {
+  font-family: 'Simplon Norm';
+  src: url('/fonts/SimplonNorm-Regular.woff2') format('woff2'),
+       url('/fonts/SimplonNorm-Regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Simplon Norm';
+  src: url('/fonts/SimplonNorm-Medium.woff2') format('woff2'),
+       url('/fonts/SimplonNorm-Medium.woff') format('woff');
+  font-weight: 500;
+  font-style: normal;
+}
+
+body {
+  font-family: 'Simplon Norm', sans-serif;
+}
